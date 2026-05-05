@@ -41,7 +41,7 @@
 
 
 
-[![Watch the Medical Dashboard demo on YouTube](https://img.youtube.com/vi/jRPqLZsAKHc/0.jpg)](https://youtu.be/jRPqLZsAKHc)
+[![Watch the Medical Dashboard demo on YouTube](https://img.youtube.com/vi/SzHazPyXoo4/0.jpg)](https://youtu.be/SzHazPyXoo4)
 
 
 
