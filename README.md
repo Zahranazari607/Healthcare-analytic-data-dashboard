@@ -37,31 +37,37 @@
 * **Scalability:** معماری به گونه‌ای طراحی شده که قابلیت اضافه شدن بیماری‌ها و پارامترهای پژوهشی جدید را داشته باشد.
 
 ---
-
 ### 🎥 Project Demo Video | ویدیوی دموی پروژه
+
+
 
 [![Watch the Medical Dashboard demo on YouTube](https://img.youtube.com/vi/jRPqLZsAKHc/0.jpg)](https://youtu.be/jRPqLZsAKHc)
 
-*برای مشاهده دموی پروژه در یوتیوب، روی تصویر بالا کلیک کنید.*
 
+
+*برای مشاهده دموی پروژه در یوتیوب، روی تصویر بالا کلیک کنید.*
 ---
 
 ### 🏁 Getting Started | شروع به کار
 
-**Prerequisites:** Ensure you have [Node.js](https://nodejs.org/) installed.
+**EN:** Prerequisites: Ensure you have [Node.js](https://nodejs.org/) installed.
+**FA:** پیش‌نیازها: مطمئن شوید که [Node.js](https://nodejs.org/) روی سیستم شما نصب شده است.
 
 1.  **Clone the repository:**
+    **FA:** ۱. کلون کردن مخزن:
     ```bash
     git clone [your-repository-url]
     cd [your-project-folder]
     ```
 
 2.  **Install dependencies:**
+    **FA:** ۲. نصب پیش‌نیازها:
     ```bash
     npm install
     ```
 
 3.  **Run the development server:**
+    **FA:** ۳. اجرای سرور توسعه:
     ```bash
     npm run dev
     ```
@@ -69,16 +75,24 @@
 ---
 
 ### 🔮 Future Roadmap | برنامه‌های آینده
-* پشتیبانی از طیف گسترده‌تری از شرایط پزشکی.
-* پیاده‌سازی مدل‌های آماری پیشرفته و ابزارهای پژوهشی پیچیده.
-* ایجاد ماژول‌های پژوهشی اختصاصی.
+
+* **EN:** Supporting a wider variety of medical conditions.
+    **FA:** پشتیبانی از طیف گسترده‌تری از شرایط پزشکی.
+* **EN:** Advanced statistical modeling and research tools.
+    **FA:** پیاده‌سازی مدل‌های آماری پیشرفته و ابزارهای پژوهشی پیچیده.
+* **EN:** Dedicated research modules.
+    **FA:** ایجاد ماژول‌های پژوهشی اختصاصی.
 
 ---
 
 ### ⚖️ Copyright & License | حقوق و مجوز
+
 **© 2026 Zahra Nazari. All rights reserved.**
-Unauthorized copying of this repository, or any of its components, is prohibited.
-این نرم‌افزار تحت قوانین حق تکثیر محافظت می‌شود.
+**EN:** Unauthorized copying of this repository, or any of its components, is prohibited.
+**FA:** کپی‌برداری غیرمجاز از این مخزن یا هر یک از اجزای آن ممنوع است. این نرم‌افزار تحت قوانین حق تکثیر محافظت می‌شود.
 
 ---
 *Dedicated to medical researchers who strive to make clinical processes more efficient.*
+---
+*تقدیم به پژوهشگران پزشکی که برای کارآمدتر کردن فرآیندهای بالینی تلاش می‌کنند.*
+---
